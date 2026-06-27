@@ -2,26 +2,26 @@
 
 return [
     'navigation' => [
-        'title' => 'Orders',
+        'title' => 'Órdenes',
     ],
 
     'tabs' => [
-        'my-purchases'    => 'My Purchases',
-        'starred'         => 'Starred',
-        'purchase-orders' => 'Purchase Orders',
-        'orders'          => 'RFQs',
-        'draft-orders'    => 'Draft RFQs',
-        'waiting-orders'  => 'Waiting RFQs',
-        'late-orders'     => 'Late RFQs',
+        'my-purchases'    => 'Mis compras',
+        'starred'         => 'Destacadas',
+        'purchase-orders' => 'Órdenes de compra',
+        'orders'          => 'Solicitudes de cotización',
+        'draft-orders'    => 'Solicitudes de cotización en borrador',
+        'waiting-orders'  => 'Solicitudes de cotización en espera',
+        'late-orders'     => 'Solicitudes de cotización atrasadas',
     ],
 
     'header-actions' => [
         'create' => [
-            'label' => 'New Order',
+            'label' => 'Nueva orden',
 
             'notification' => [
-                'title' => 'Order created',
-                'body'  => 'The order has been created successfully.',
+                'title' => 'Orden creada',
+                'body'  => 'La orden ha sido creada correctamente.',
             ],
         ],
     ],

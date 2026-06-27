@@ -2,34 +2,34 @@
 
 return [
     'form' => [
-        'name'       => 'Name',
-        'short-name' => 'Short Name',
+        'name'       => 'Nombre',
+        'short-name' => 'Nombre corto',
     ],
 
     'table' => [
         'columns' => [
-            'name'       => 'Name',
-            'short-name' => 'Short Name',
-            'created-at' => 'Created At',
-            'updated-at' => 'Updated At',
+            'name'       => 'Nombre',
+            'short-name' => 'Nombre corto',
+            'created-at' => 'Creado el',
+            'updated-at' => 'Actualizado el',
         ],
 
         'filters' => [
-            'creator' => 'Creator',
+            'creator' => 'Creado por',
         ],
 
         'actions' => [
             'edit' => [
                 'notification' => [
-                    'title' => 'Title updated',
-                    'body'  => 'The Title has been updated successfully.',
+                    'title' => 'Título actualizado',
+                    'body'  => 'El título ha sido actualizado correctamente.',
                 ],
             ],
 
             'delete' => [
                 'notification' => [
-                    'title' => 'Title deleted',
-                    'body'  => 'The title has been deleted successfully.',
+                    'title' => 'Título eliminado',
+                    'body'  => 'El título ha sido eliminado correctamente.',
                 ],
             ],
         ],
@@ -37,8 +37,8 @@ return [
         'bulk-actions' => [
             'delete' => [
                 'notification' => [
-                    'title' => 'Titles deleted',
-                    'body'  => 'The titles has been deleted successfully.',
+                    'title' => 'Títulos eliminados',
+                    'body'  => 'Los títulos han sido eliminados correctamente.',
                 ],
             ],
         ],

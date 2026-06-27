@@ -3,65 +3,65 @@
 return [
     'table' => [
         'columns' => [
-            'reference'         => 'Reference',
-            'total-amount'      => 'Total Amount',
-            'confirmation-date' => 'Confirmation Date',
-            'status'            => 'Status',
+            'reference'         => 'Referencia',
+            'total-amount'      => 'Monto total',
+            'confirmation-date' => 'Fecha de confirmación',
+            'status'            => 'Estado',
         ],
     ],
 
     'infolist' => [
         'settings' => [
             'entries' => [
-                'buyer' => 'Buyer',
+                'buyer' => 'Comprador',
             ],
 
             'actions' => [
                 'accept' => [
-                    'label' => 'Accept',
+                    'label' => 'Aceptar',
 
                     'notification' => [
-                        'title' => 'Quotation Accepted',
-                        'body'  => 'The RFQ has been acknowledged successfully.',
+                        'title' => 'Cotización aceptada',
+                        'body'  => 'La solicitud de cotización ha sido confirmada correctamente.',
                     ],
 
                     'message' => [
-                        'body' => 'The RFQ has been acknowledged by vendor.',
+                        'body' => 'La solicitud de cotización ha sido confirmada por el proveedor.',
                     ],
                 ],
 
                 'decline' => [
-                    'label' => 'Decline',
+                    'label' => 'Rechazar',
 
                     'notification' => [
-                        'title' => 'Quotation Declined',
-                        'body'  => 'The RFQ has been declined successfully.',
+                        'title' => 'Cotización rechazada',
+                        'body'  => 'La solicitud de cotización ha sido rechazada correctamente.',
                     ],
 
                     'message' => [
-                        'body' => 'The RFQ has been declined by vendor.',
+                        'body' => 'La solicitud de cotización ha sido rechazada por el proveedor.',
                     ],
                 ],
 
                 'print' => [
-                    'label' => 'Download/Print',
+                    'label' => 'Descargar/Imprimir',
                 ],
             ],
         ],
 
         'general' => [
             'entries' => [
-                'purchase-order'        => 'Purchase Order #:id',
-                'quotation'             => 'Request for Quotation #:id',
-                'order-date'            => 'Order Date',
-                'from'                  => 'From',
-                'confirmation-date'     => 'Confirmation Date',
-                'receipt-date'          => 'Receipt Date',
-                'products'              => 'Products',
-                'untaxed-amount'        => 'Untaxed Amount',
-                'tax-amount'            => 'Tax Amount',
+                'purchase-order'        => 'Orden de compra #:id',
+                'quotation'             => 'Solicitud de cotización #:id',
+                'order-date'            => 'Fecha de la orden',
+                'from'                  => 'De',
+                'confirmation-date'     => 'Fecha de confirmación',
+                'receipt-date'          => 'Fecha de recepción',
+                'products'              => 'Productos',
+                'untaxed-amount'        => 'Monto sin impuestos',
+                'tax-amount'            => 'Monto de impuestos',
                 'total'                 => 'Total',
-                'communication-history' => 'Communication History',
+                'communication-history' => 'Historial de comunicación',
             ],
         ],
     ],

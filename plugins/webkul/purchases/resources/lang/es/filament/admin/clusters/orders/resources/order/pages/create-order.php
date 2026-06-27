@@ -1,10 +1,10 @@
 <?php
 
 return [
-    'title' => 'Create Order',
+    'title' => 'Crear orden',
 
     'notification' => [
-        'title' => 'Order created',
-        'body'  => 'The order has been created successfully.',
+        'title' => 'Orden creada',
+        'body'  => 'La orden ha sido creada correctamente.',
     ],
 ];

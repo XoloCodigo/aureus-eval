@@ -1,13 +1,13 @@
 <?php
 
 return [
-    'label' => 'Set to Draft',
+    'label' => 'Marcar como borrador',
 
     'action' => [
         'notification' => [
             'success' => [
-                'title' => 'Order marked as draft',
-                'body'  => 'The order has been marked as draft successfully.',
+                'title' => 'Orden marcada como borrador',
+                'body'  => 'La orden ha sido marcada como borrador correctamente.',
             ],
         ],
     ],

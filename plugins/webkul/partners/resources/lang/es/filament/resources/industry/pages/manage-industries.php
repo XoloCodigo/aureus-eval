@@ -3,17 +3,17 @@
 return [
     'header-actions' => [
         'create' => [
-            'label' => 'New Industry',
+            'label' => 'Nueva industria',
 
             'notification' => [
-                'title' => 'Industry created',
-                'body'  => 'The industry has been created successfully.',
+                'title' => 'Industria creada',
+                'body'  => 'La industria ha sido creada correctamente.',
             ],
         ],
     ],
 
     'tabs' => [
-        'all'      => 'All',
-        'archived' => 'Archived',
+        'all'      => 'Todas',
+        'archived' => 'Archivadas',
     ],
 ];

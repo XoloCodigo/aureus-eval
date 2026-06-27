@@ -2,44 +2,44 @@
 
 return [
     'form' => [
-        'name'      => 'Name',
-        'full-name' => 'Full Name',
+        'name'      => 'Nombre',
+        'full-name' => 'Nombre completo',
     ],
 
     'table' => [
         'columns' => [
-            'name'       => 'Name',
-            'full-name'  => 'Full Name',
-            'created-at' => 'Created At',
-            'updated-at' => 'Updated At',
+            'name'       => 'Nombre',
+            'full-name'  => 'Nombre completo',
+            'created-at' => 'Creado el',
+            'updated-at' => 'Actualizado el',
         ],
 
         'actions' => [
             'edit' => [
                 'notification' => [
-                    'title' => 'Industry updated',
-                    'body'  => 'The industry has been updated successfully.',
+                    'title' => 'Industria actualizada',
+                    'body'  => 'La industria ha sido actualizada correctamente.',
                 ],
             ],
 
             'restore' => [
                 'notification' => [
-                    'title' => 'Industry restored',
-                    'body'  => 'The industry has been restored successfully.',
+                    'title' => 'Industria restaurada',
+                    'body'  => 'La industria ha sido restaurada correctamente.',
                 ],
             ],
 
             'delete' => [
                 'notification' => [
-                    'title' => 'Industry deleted',
-                    'body'  => 'The industry has been deleted successfully.',
+                    'title' => 'Industria eliminada',
+                    'body'  => 'La industria ha sido eliminada correctamente.',
                 ],
             ],
 
             'force-delete' => [
                 'notification' => [
-                    'title' => 'Industry force deleted',
-                    'body'  => 'The industry has been force deleted successfully.',
+                    'title' => 'Industria eliminada permanentemente',
+                    'body'  => 'La industria ha sido eliminada permanentemente.',
                 ],
             ],
         ],
@@ -47,22 +47,22 @@ return [
         'bulk-actions' => [
             'restore' => [
                 'notification' => [
-                    'title' => 'Industries restored',
-                    'body'  => 'The industries has been restored successfully.',
+                    'title' => 'Industrias restauradas',
+                    'body'  => 'Las industrias han sido restauradas correctamente.',
                 ],
             ],
 
             'delete' => [
                 'notification' => [
-                    'title' => 'Industries deleted',
-                    'body'  => 'The industries has been deleted successfully.',
+                    'title' => 'Industrias eliminadas',
+                    'body'  => 'Las industrias han sido eliminadas correctamente.',
                 ],
             ],
 
             'force-delete' => [
                 'notification' => [
-                    'title' => 'Industries force deleted',
-                    'body'  => 'The industries has been force deleted successfully.',
+                    'title' => 'Industrias eliminadas permanentemente',
+                    'body'  => 'Las industrias han sido eliminadas permanentemente.',
                 ],
             ],
         ],

@@ -2,23 +2,23 @@
 
 return [
     'navigation' => [
-        'title' => 'Orders',
+        'title' => 'Órdenes',
     ],
 
     'tabs' => [
-        'my-orders'      => 'My Orders',
-        'starred'        => 'Starred',
-        'waiting-bills'  => 'Waiting Bills',
-        'received-bills' => 'Bills Received',
+        'my-orders'      => 'Mis órdenes',
+        'starred'        => 'Destacadas',
+        'waiting-bills'  => 'Facturas pendientes',
+        'received-bills' => 'Facturas recibidas',
     ],
 
     'header-actions' => [
         'create' => [
-            'label' => 'New Order',
+            'label' => 'Nueva orden',
 
             'notification' => [
-                'title' => 'Order created',
-                'body'  => 'The order has been created successfully.',
+                'title' => 'Orden creada',
+                'body'  => 'La orden ha sido creada correctamente.',
             ],
         ],
     ],

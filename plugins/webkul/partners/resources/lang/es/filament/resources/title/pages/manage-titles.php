@@ -3,11 +3,11 @@
 return [
     'header-actions' => [
         'create' => [
-            'label' => 'New Title',
+            'label' => 'Nuevo título',
 
             'notification' => [
-                'title' => 'Title created',
-                'body'  => 'The title has been created successfully.',
+                'title' => 'Título creado',
+                'body'  => 'El título ha sido creado correctamente.',
             ],
         ],
     ],

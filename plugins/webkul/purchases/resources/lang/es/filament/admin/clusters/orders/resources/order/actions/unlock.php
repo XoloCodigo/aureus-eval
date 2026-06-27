@@ -1,13 +1,13 @@
 <?php
 
 return [
-    'label' => 'Unlock',
+    'label' => 'Desbloquear',
 
     'action' => [
         'notification' => [
             'success' => [
-                'title' => 'Order unlock',
-                'body'  => 'The order has been unlock successfully.',
+                'title' => 'Orden desbloqueada',
+                'body'  => 'La orden ha sido desbloqueada correctamente.',
             ],
         ],
     ],

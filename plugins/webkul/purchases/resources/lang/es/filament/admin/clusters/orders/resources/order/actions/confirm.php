@@ -1,13 +1,13 @@
 <?php
 
 return [
-    'label' => 'Confirm Order',
+    'label' => 'Confirmar orden',
 
     'action' => [
         'notification' => [
             'success' => [
-                'title' => 'Order confirmed',
-                'body'  => 'The order has been confirmed successfully.',
+                'title' => 'Orden confirmada',
+                'body'  => 'La orden ha sido confirmada correctamente.',
             ],
         ],
     ],

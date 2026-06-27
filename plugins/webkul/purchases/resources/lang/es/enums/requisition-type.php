@@ -1,6 +1,6 @@
 <?php
 
 return [
-    'blanket-order'     => 'Blanket Order',
-    'purchase-template' => 'Purchase Template',
+    'blanket-order'     => 'Orden abierta',
+    'purchase-template' => 'Plantilla de compra',
 ];

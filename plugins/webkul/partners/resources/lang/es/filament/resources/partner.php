@@ -2,8 +2,8 @@
 
 return [
     'global-search' => [
-        'email' => 'Email',
-        'phone' => 'Phone',
+        'email' => 'Correo electrónico',
+        'phone' => 'Teléfono',
     ],
 
     'form' => [
@@ -12,33 +12,33 @@ return [
                 'title' => 'General',
 
                 'fields' => [
-                    'company'    => 'Company',
+                    'company'    => 'Empresa',
                     'avatar'     => 'Avatar',
-                    'tax-id'     => 'Tax ID',
-                    'job-title'  => 'Job Title',
-                    'phone'      => 'Phone',
-                    'mobile'     => 'Mobile',
-                    'email'      => 'Email',
-                    'website'    => 'Website',
-                    'title'      => 'Title',
-                    'name'       => 'Name',
-                    'short-name' => 'Short Name',
-                    'tags'       => 'Tags',
+                    'tax-id'     => 'RFC',
+                    'job-title'  => 'Puesto',
+                    'phone'      => 'Teléfono',
+                    'mobile'     => 'Celular',
+                    'email'      => 'Correo electrónico',
+                    'website'    => 'Sitio web',
+                    'title'      => 'Título',
+                    'name'       => 'Nombre',
+                    'short-name' => 'Nombre corto',
+                    'tags'       => 'Etiquetas',
                     'color'      => 'Color',
                 ],
 
                 'address' => [
-                    'title' => 'Address',
+                    'title' => 'Dirección',
 
                     'fields' => [
-                        'street1'  => 'Street 1',
-                        'street2'  => 'Street 2',
-                        'city'     => 'City',
-                        'zip'      => 'ZIP',
-                        'state'    => 'State',
-                        'country'  => 'Country',
-                        'name'     => 'Name',
-                        'code'     => 'Code',
+                        'street1'  => 'Calle 1',
+                        'street2'  => 'Calle 2',
+                        'city'     => 'Ciudad',
+                        'zip'      => 'Código postal',
+                        'state'    => 'Estado',
+                        'country'  => 'País',
+                        'name'     => 'Nombre',
+                        'code'     => 'Nombre corto',
                     ],
                 ],
             ],
@@ -46,15 +46,15 @@ return [
 
         'tabs' => [
             'sales-purchase' => [
-                'title' => 'Sales and Purchases',
+                'title' => 'Ventas y compras',
 
                 'fields' => [
-                    'responsible'           => 'Responsible',
-                    'responsible-hint-text' => 'This is internal salesperson responsible for this customer',
-                    'company-id'            => 'Company ID',
-                    'company-id-hint-text'  => 'The company\'s registry number, used if different from the Tax ID. It must be unique among all partners within the same country.',
-                    'reference'             => 'Reference',
-                    'industry'              => 'Industry',
+                    'responsible'           => 'Responsable',
+                    'responsible-hint-text' => 'Este es el vendedor interno responsable de este cliente',
+                    'company-id'            => 'ID de empresa',
+                    'company-id-hint-text'  => 'El número de registro de la empresa, usado si es diferente del RFC. Debe ser único entre todos los contactos dentro del mismo país.',
+                    'reference'             => 'Referencia',
+                    'industry'              => 'Industria',
                 ],
             ],
         ],
@@ -62,70 +62,70 @@ return [
 
     'table' => [
         'columns' => [
-            'parent'     => 'Parent',
+            'parent'     => 'Padre',
         ],
 
         'groups' => [
-            'account-type' => 'Account Type',
-            'parent'       => 'Parent',
-            'title'        => 'Title',
-            'job-title'    => 'Job Title',
-            'industry'     => 'Industry',
+            'account-type' => 'Tipo de cuenta',
+            'parent'       => 'Padre',
+            'title'        => 'Título',
+            'job-title'    => 'Puesto',
+            'industry'     => 'Industria',
         ],
 
         'filters' => [
-            'account-type'     => 'Account Type',
-            'name'             => 'Name',
-            'email'            => 'Email',
-            'parent'           => 'Parent',
-            'title'            => 'Title',
-            'tax-id'           => 'Tax ID',
-            'phone'            => 'Phone',
-            'mobile'           => 'Mobile',
-            'job-title'        => 'Job Title',
-            'website'          => 'Website',
-            'company-registry' => 'Company Registry',
-            'responsible'      => 'Responsible',
-            'reference'        => 'Reference',
-            'parent'           => 'Parent',
-            'creator'          => 'Creator',
-            'company'          => 'Company',
-            'industry'         => 'Industry',
-            'industry'         => 'Industry',
+            'account-type'     => 'Tipo de cuenta',
+            'name'             => 'Nombre',
+            'email'            => 'Correo electrónico',
+            'parent'           => 'Padre',
+            'title'            => 'Título',
+            'tax-id'           => 'RFC',
+            'phone'            => 'Teléfono',
+            'mobile'           => 'Celular',
+            'job-title'        => 'Puesto',
+            'website'          => 'Sitio web',
+            'company-registry' => 'Registro de empresa',
+            'responsible'      => 'Responsable',
+            'reference'        => 'Referencia',
+            'parent'           => 'Padre',
+            'creator'          => 'Creador',
+            'company'          => 'Empresa',
+            'industry'         => 'Industria',
+            'industry'         => 'Industria',
         ],
 
         'actions' => [
             'edit' => [
                 'notification' => [
-                    'title' => 'Contact updated',
-                    'body'  => 'The contact has been updated successfully.',
+                    'title' => 'Contacto actualizado',
+                    'body'  => 'El contacto ha sido actualizado correctamente.',
                 ],
             ],
 
             'restore' => [
                 'notification' => [
-                    'title' => 'Contact restored',
-                    'body'  => 'The contact has been restored successfully.',
+                    'title' => 'Contacto restaurado',
+                    'body'  => 'El contacto ha sido restaurado correctamente.',
                 ],
             ],
 
             'delete' => [
                 'notification' => [
-                    'title' => 'Contact deleted',
-                    'body'  => 'The contact has been deleted successfully.',
+                    'title' => 'Contacto eliminado',
+                    'body'  => 'El contacto ha sido eliminado correctamente.',
                 ],
             ],
 
             'force-delete' => [
                 'notification' => [
                     'success' => [
-                        'title' => 'Contact force deleted',
-                        'body'  => 'The contact has been force deleted successfully.',
+                        'title' => 'Contacto eliminado permanentemente',
+                        'body'  => 'El contacto ha sido eliminado permanentemente.',
                     ],
 
                     'error' => [
-                        'title' => 'Contact could not be deleted',
-                        'body'  => 'The contact cannot be deleted because it is currently in use.',
+                        'title' => 'No se pudo eliminar el contacto',
+                        'body'  => 'El contacto no puede eliminarse porque está en uso actualmente.',
                     ],
                 ],
             ],
@@ -134,28 +134,28 @@ return [
         'bulk-actions' => [
             'restore' => [
                 'notification' => [
-                    'title' => 'Contacts restored',
-                    'body'  => 'The contacts has been restored successfully.',
+                    'title' => 'Contactos restaurados',
+                    'body'  => 'Los contactos han sido restaurados correctamente.',
                 ],
             ],
 
             'delete' => [
                 'notification' => [
-                    'title' => 'Contacts deleted',
-                    'body'  => 'The contacts has been deleted successfully.',
+                    'title' => 'Contactos eliminados',
+                    'body'  => 'Los contactos han sido eliminados correctamente.',
                 ],
             ],
 
             'force-delete' => [
                 'notification' => [
                     'success' => [
-                        'title' => 'Contacts force deleted',
-                        'body'  => 'The contacts has been force deleted successfully.',
+                        'title' => 'Contactos eliminados permanentemente',
+                        'body'  => 'Los contactos han sido eliminados permanentemente.',
                     ],
 
                     'error' => [
-                        'title' => 'Contacts could not be deleted',
-                        'body'  => 'The contacts cannot be deleted because they are currently in use.',
+                        'title' => 'No se pudieron eliminar los contactos',
+                        'body'  => 'Los contactos no pueden eliminarse porque están en uso actualmente.',
                     ],
                 ],
             ],
@@ -168,32 +168,32 @@ return [
                 'title' => 'General',
 
                 'fields' => [
-                    'company'    => 'Company',
+                    'company'    => 'Empresa',
                     'avatar'     => 'Avatar',
-                    'tax-id'     => 'Tax ID',
-                    'job-title'  => 'Job Title',
-                    'phone'      => 'Phone',
-                    'mobile'     => 'Mobile',
-                    'email'      => 'Email',
-                    'website'    => 'Website',
-                    'title'      => 'Title',
-                    'name'       => 'Name',
-                    'short-name' => 'Short Name',
-                    'tags'       => 'Tags',
+                    'tax-id'     => 'RFC',
+                    'job-title'  => 'Puesto',
+                    'phone'      => 'Teléfono',
+                    'mobile'     => 'Celular',
+                    'email'      => 'Correo electrónico',
+                    'website'    => 'Sitio web',
+                    'title'      => 'Título',
+                    'name'       => 'Nombre',
+                    'short-name' => 'Nombre corto',
+                    'tags'       => 'Etiquetas',
                 ],
 
                 'address' => [
-                    'title' => 'Address',
+                    'title' => 'Dirección',
 
                     'fields' => [
-                        'street1'  => 'Street 1',
-                        'street2'  => 'Street 2',
-                        'city'     => 'City',
-                        'zip'      => 'ZIP',
-                        'state'    => 'State',
-                        'country'  => 'Country',
-                        'name'     => 'Name',
-                        'code'     => 'Code',
+                        'street1'  => 'Calle 1',
+                        'street2'  => 'Calle 2',
+                        'city'     => 'Ciudad',
+                        'zip'      => 'Código postal',
+                        'state'    => 'Estado',
+                        'country'  => 'País',
+                        'name'     => 'Nombre',
+                        'code'     => 'Nombre corto',
                     ],
                 ],
             ],
@@ -201,15 +201,15 @@ return [
 
         'tabs' => [
             'sales-purchase' => [
-                'title' => 'Sales and Purchases',
+                'title' => 'Ventas y compras',
 
                 'fields' => [
-                    'responsible'           => 'Responsible',
-                    'responsible-hint-text' => 'This is internal salesperson responsible for this customer',
-                    'company-id'            => 'Company ID',
-                    'company-id-hint-text'  => 'The registry number of the company. Use it if it is different from the Tax ID. It must be unique across all partners of a same country',
-                    'reference'             => 'Reference',
-                    'industry'              => 'Industry',
+                    'responsible'           => 'Responsable',
+                    'responsible-hint-text' => 'Este es el vendedor interno responsable de este cliente',
+                    'company-id'            => 'ID de empresa',
+                    'company-id-hint-text'  => 'El número de registro de la empresa. Úselo si es diferente del RFC. Debe ser único entre todos los contactos de un mismo país',
+                    'reference'             => 'Referencia',
+                    'industry'              => 'Industria',
                 ],
             ],
         ],

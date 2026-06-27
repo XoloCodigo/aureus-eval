@@ -2,6 +2,6 @@
 
 return [
     'individual' => 'Individual',
-    'company'    => 'Company',
-    'address'    => 'Address',
+    'company'    => 'Empresa',
+    'address'    => 'Dirección',
 ];

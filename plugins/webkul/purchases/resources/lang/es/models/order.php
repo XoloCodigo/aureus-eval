@@ -1,16 +1,16 @@
 <?php
 
 return [
-    'title'          => 'Order',
+    'title'          => 'Orden',
 
     'log-attributes' => [
-        'state'             => 'Status',
-        'untaxed-amount'    => 'Untaxed Amount',
-        'partner-reference' => 'Vendor Reference',
-        'origin'            => 'Source Document',
-        'partner'           => 'Vendor',
-        'buyer'             => 'Buyer',
-        'payment-term'      => 'Payment Term',
-        'fiscal-position'   => 'Fiscal Position',
+        'state'             => 'Estado',
+        'untaxed-amount'    => 'Importe sin impuestos',
+        'partner-reference' => 'Referencia del proveedor',
+        'origin'            => 'Documento de origen',
+        'partner'           => 'Proveedor',
+        'buyer'             => 'Comprador',
+        'payment-term'      => 'Término de pago',
+        'fiscal-position'   => 'Posición fiscal',
     ],
 ];

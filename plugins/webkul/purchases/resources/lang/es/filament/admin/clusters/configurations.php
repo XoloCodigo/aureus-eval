@@ -2,7 +2,7 @@
 
 return [
     'navigation' => [
-        'title' => 'Configurations',
-        'group' => 'Purchase',
+        'title' => 'Configuración',
+        'group' => 'Compras',
     ],
 ];

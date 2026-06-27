@@ -1,8 +1,8 @@
 <?php
 
 return [
-    'no'      => 'Noting To Receive',
-    'pending' => 'Pending',
-    'partial' => 'Partially Received',
-    'full'    => 'Fully Received',
+    'no'      => 'Nada por recibir',
+    'pending' => 'Pendiente',
+    'partial' => 'Recibido parcialmente',
+    'full'    => 'Totalmente recibido',
 ];

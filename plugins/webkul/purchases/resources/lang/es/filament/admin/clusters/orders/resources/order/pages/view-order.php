@@ -3,19 +3,19 @@
 return [
     'header-actions' => [
         'print' => [
-            'label' => 'Print',
+            'label' => 'Imprimir',
         ],
 
         'delete' => [
             'notification' => [
                 'success' => [
-                    'title' => 'Order Deleted',
-                    'body'  => 'The order has been deleted successfully.',
+                    'title' => 'Orden eliminada',
+                    'body'  => 'La orden ha sido eliminada correctamente.',
                 ],
 
                 'error' => [
-                    'title' => 'Order could not be deleted',
-                    'body'  => 'The order cannot be deleted because it is currently in use.',
+                    'title' => 'No se pudo eliminar la orden',
+                    'body'  => 'La orden no puede eliminarse porque está en uso actualmente.',
                 ],
             ],
         ],

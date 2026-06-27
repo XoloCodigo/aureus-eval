@@ -2,44 +2,44 @@
 
 return [
     'form' => [
-        'name'  => 'Name',
+        'name'  => 'Nombre',
         'color' => 'Color',
     ],
 
     'table' => [
         'columns' => [
-            'name'       => 'Name',
+            'name'       => 'Nombre',
             'color'      => 'Color',
-            'created-at' => 'Created At',
-            'updated-at' => 'Updated At',
+            'created-at' => 'Creado el',
+            'updated-at' => 'Actualizado el',
         ],
 
         'actions' => [
             'edit' => [
                 'notification' => [
-                    'title' => 'Tag updated',
-                    'body'  => 'The tag has been updated successfully.',
+                    'title' => 'Etiqueta actualizada',
+                    'body'  => 'La etiqueta ha sido actualizada correctamente.',
                 ],
             ],
 
             'restore' => [
                 'notification' => [
-                    'title' => 'Tag restored',
-                    'body'  => 'The tag has been restored successfully.',
+                    'title' => 'Etiqueta restaurada',
+                    'body'  => 'La etiqueta ha sido restaurada correctamente.',
                 ],
             ],
 
             'delete' => [
                 'notification' => [
-                    'title' => 'Tag deleted',
-                    'body'  => 'The tag has been deleted successfully.',
+                    'title' => 'Etiqueta eliminada',
+                    'body'  => 'La etiqueta ha sido eliminada correctamente.',
                 ],
             ],
 
             'force-delete' => [
                 'notification' => [
-                    'title' => 'Tag force deleted',
-                    'body'  => 'The tag has been force deleted successfully.',
+                    'title' => 'Etiqueta eliminada permanentemente',
+                    'body'  => 'La etiqueta ha sido eliminada permanentemente.',
                 ],
             ],
         ],
@@ -47,22 +47,22 @@ return [
         'bulk-actions' => [
             'restore' => [
                 'notification' => [
-                    'title' => 'Tags restored',
-                    'body'  => 'The tags has been restored successfully.',
+                    'title' => 'Etiquetas restauradas',
+                    'body'  => 'Las etiquetas han sido restauradas correctamente.',
                 ],
             ],
 
             'delete' => [
                 'notification' => [
-                    'title' => 'Tags deleted',
-                    'body'  => 'The tags has been deleted successfully.',
+                    'title' => 'Etiquetas eliminadas',
+                    'body'  => 'Las etiquetas han sido eliminadas correctamente.',
                 ],
             ],
 
             'force-delete' => [
                 'notification' => [
-                    'title' => 'Tags force deleted',
-                    'body'  => 'The tags has been force deleted successfully.',
+                    'title' => 'Etiquetas eliminadas permanentemente',
+                    'body'  => 'Las etiquetas han sido eliminadas permanentemente.',
                 ],
             ],
         ],

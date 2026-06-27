@@ -2,37 +2,37 @@
 
 return [
     'notification' => [
-        'title' => 'Order updated',
-        'body'  => 'The order has been updated successfully.',
+        'title' => 'Orden actualizada',
+        'body'  => 'La orden ha sido actualizada correctamente.',
     ],
 
     'header-actions' => [
         'confirm' => [
-            'label' => 'Confirm',
+            'label' => 'Confirmar',
         ],
 
         'close' => [
-            'label' => 'Close',
+            'label' => 'Cerrar',
         ],
 
         'cancel' => [
-            'label' => 'Cancel',
+            'label' => 'Cancelar',
         ],
 
         'print' => [
-            'label' => 'Print',
+            'label' => 'Imprimir',
         ],
 
         'delete' => [
             'notification' => [
                 'success' => [
-                    'title' => 'Order deleted',
-                    'body'  => 'The order has been deleted successfully.',
+                    'title' => 'Orden eliminada',
+                    'body'  => 'La orden ha sido eliminada correctamente.',
                 ],
 
                 'error' => [
-                    'title' => 'Order could not be deleted',
-                    'body'  => 'The order cannot be deleted because it is currently in use.',
+                    'title' => 'No se pudo eliminar la orden',
+                    'body'  => 'La orden no puede eliminarse porque está en uso actualmente.',
                 ],
             ],
         ],
