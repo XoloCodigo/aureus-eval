@@ -32,3 +32,16 @@ it('passes when the edited migrations have not been applied to this database', f
         'migrations' => ['2099_01_01_000000_create_something_that_never_ran_table'],
     ])->assertExitCode(0);
 });
+
+it('passes when --since finds no edited migration, the healthy sync', function () {
+    // The 2026-09 sync only added migrations; the gate reported a usage error.
+    $this->artisan('petfood:migration-drift', ['--since' => 'HEAD'])->assertExitCode(0);
+});
+
+it('fails closed when git cannot diff the ref', function () {
+    $this->artisan('petfood:migration-drift', ['--since' => 'no-such-ref-xyz'])->assertExitCode(1);
+});
+
+it('rejects a call with neither migration names nor --since', function () {
+    $this->artisan('petfood:migration-drift')->assertExitCode(2);
+});

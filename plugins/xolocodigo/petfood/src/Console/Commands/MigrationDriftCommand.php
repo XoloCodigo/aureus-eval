@@ -30,12 +30,19 @@ class MigrationDriftCommand extends Command
 
     public function handle(): int
     {
-        $edited = $this->argument('migrations') ?: $this->editedSince($this->option('since'));
+        $since = $this->option('since');
 
-        if (! $edited) {
+        if (! $this->argument('migrations') && ! $since) {
             $this->components->error('Pass migration names or --since=<git-ref>.');
 
             return self::INVALID;
+        }
+
+        $edited = $this->argument('migrations') ?: $this->editedSince($since);
+
+        // Fail closed: a diff we could not read must never pass as "no drift".
+        if ($edited === null) {
+            return self::FAILURE;
         }
 
         $applied = DB::table('migrations')->whereIn('migration', $edited)->pluck('migration');
@@ -53,16 +60,13 @@ class MigrationDriftCommand extends Command
     }
 
     /**
-     * Migrations modified (not added) between $ref and HEAD.
+     * Migrations modified (not added) between $ref and HEAD, or null when git
+     * cannot produce the diff.
      *
-     * @return array<int, string>
+     * @return array<int, string>|null
      */
-    protected function editedSince(?string $ref): array
+    protected function editedSince(string $ref): ?array
     {
-        if (! $ref) {
-            return [];
-        }
-
         $result = Process::path(base_path())->run([
             'git', 'diff', '--name-status', '--diff-filter=M', $ref.'..HEAD', '--', '*/database/migrations/*',
         ]);
@@ -70,7 +74,7 @@ class MigrationDriftCommand extends Command
         if (! $result->successful()) {
             $this->components->error('git diff failed: '.trim($result->errorOutput()));
 
-            return [];
+            return null;
         }
 
         return collect(preg_split('/\R/', trim($result->output()), -1, PREG_SPLIT_NO_EMPTY))

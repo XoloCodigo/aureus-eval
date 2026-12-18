@@ -28,6 +28,13 @@ yarn-error.log
 /.claude
 boost.json
 opencode.json
+/CLAUDE.md
+/docs/superpowers/
+/docs/ESTADO.md
+/docs/ESTADO_historico.md
+/docs/levantamiento-winners-por-area.md
+/XOLOCODIGO-DEV.md
+/docs/guion-demo-winners.md
 /playwright-report
 /test-results
 /nativephp
@@ -35,3 +42,10 @@ opencode.json
 # Credential files (keystores, private keys, etc.)
 /credentials/
 .playwright-mcp
+
+# Paquete de iconos (fuente de assets — se procesan al plugin, no se versiona)
+/Paquete de iconos modernos ERP.zip
+/iconos-svg/
+scripts/qwen.ps1
+scripts/qwen-context.md
+/scripts/panel.ps1
