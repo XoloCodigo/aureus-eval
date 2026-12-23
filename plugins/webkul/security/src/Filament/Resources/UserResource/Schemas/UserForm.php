@@ -60,6 +60,7 @@ class UserForm
                                             ->password()
                                             ->revealable(filament()->arePasswordsRevealable())
                                             ->hiddenOn('edit')
+                                            ->dehydrated(false)
                                             ->rule('required', fn ($get) => (bool) $get('password'))
                                             ->same('password'),
                                     ])
@@ -73,10 +74,16 @@ class UserForm
                                             ->multiple()
                                             ->required()
                                             ->preload()
+                                            ->disabled(fn (?User $record): bool => filled($record) && Auth::id() === $record->id)
+                                            ->helperText(fn (?User $record): ?string => filled($record) && Auth::id() === $record->id
+                                                ? __('security::filament/resources/user.form.sections.permissions.fields.roles-self-change-disabled')
+                                                : null)
                                             ->rule(function (?User $record) {
                                                 return function (string $attribute, $value, Closure $fail) use ($record): void {
                                                     try {
                                                         UserResource::ensureAdminRoleConstraints($record, (array) $value);
+
+                                                        UserResource::ensureAssignableRoles($record, (array) $value);
                                                     } catch (ValidationException $exception) {
                                                         $messages = $exception->errors()['roles'] ?? [];
 
@@ -177,9 +184,9 @@ class UserForm
                                                 modifyQueryUsing: fn (Builder $query, $state) => $query->withTrashed()->where(hide_deleted_unless_selected($state))->withoutGlobalScope(AllowedCompanyScope::class),
                                             )
                                             ->getOptionLabelFromRecordUsing(function ($record): string {
-                                                return $record->name.($record->trashed() ? ' (Deleted)' : '');
+                                                return $record->name.trashed_label_suffix($record);
                                             })
-                                            ->disableOptionWhen(fn ($label) => str_contains($label, ' (Deleted)'))
+                                            ->disableOptionWhen(fn ($component, $value): bool => is_trashed_option($component, $value))
                                             ->required()
                                             ->rule(fn (Get $get): Closure => function (string $attribute, $value, Closure $fail) use ($get) {
                                                 $allowed = $get('allowed_companies') ?? [];
