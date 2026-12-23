@@ -34,6 +34,13 @@ class SqliteDialect implements DatabaseDialect
         return "STRFTIME('%Y-%m', {$column})";
     }
 
+    public function shortDate(string $column): string
+    {
+        // STRFTIME has no month-name format, so index into the English names MySQL's %b returns.
+        return "SUBSTR('JanFebMarAprMayJunJulAugSepOctNovDec', STRFTIME('%m', {$column}) * 3 - 2, 3)"
+            ." || ' ' || CAST(STRFTIME('%d', {$column}) AS INTEGER) || ', ' || STRFTIME('%Y', {$column})";
+    }
+
     public function alterColumnType(string $table, string $column, string $blueprintMethod, string $postgresType, string $postgresUsing): void
     {
         // SQLite has no ALTER COLUMN TYPE; Laravel's ->change() rebuilds the

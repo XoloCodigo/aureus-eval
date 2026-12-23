@@ -42,3 +42,11 @@ it('buckets a timestamp into YYYY-MM for group-by-month reporting', function () 
 
     expect($bucket)->toBe('2026-08');
 });
+
+it('formats a timestamp as a short date, the way MySQL does', function () {
+    $date = DB::query()
+        ->selectRaw(db_dialect()->shortDate("'2026-08-07 13:45:00'").' as short_date')
+        ->value('short_date');
+
+    expect($date)->toBe('Aug 7, 2026');
+});

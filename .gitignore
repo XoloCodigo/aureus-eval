@@ -49,3 +49,5 @@ opencode.json
 scripts/qwen.ps1
 scripts/qwen-context.md
 /scripts/panel.ps1
+/scripts/auditor.ps1
+/scripts/auditor-context.md
